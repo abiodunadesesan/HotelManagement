@@ -1,0 +1,47 @@
+C:\Users\adesesan abiodun\source\repos\HotelManagement2\HotelManagement2\bin\Debug\HotelManagement2.exe.config
+C:\Users\adesesan abiodun\source\repos\HotelManagement2\HotelManagement2\bin\Debug\HotelManagement2.exe
+C:\Users\adesesan abiodun\source\repos\HotelManagement2\HotelManagement2\bin\Debug\HotelManagement2.pdb
+C:\Users\adesesan abiodun\source\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.csproj.AssemblyReference.cache
+C:\Users\adesesan abiodun\source\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.csproj.SuggestedBindingRedirects.cache
+C:\Users\adesesan abiodun\source\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.Clientinfo.resources
+C:\Users\adesesan abiodun\source\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.Form1.resources
+C:\Users\adesesan abiodun\source\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.MainForm.resources
+C:\Users\adesesan abiodun\source\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.Properties.Resources.resources
+C:\Users\adesesan abiodun\source\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.ReservationInfo.resources
+C:\Users\adesesan abiodun\source\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.Roominfo.resources
+C:\Users\adesesan abiodun\source\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.Staffinfo.resources
+C:\Users\adesesan abiodun\source\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.csproj.GenerateResource.cache
+C:\Users\adesesan abiodun\source\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.csproj.CoreCompileInputs.cache
+C:\Users\adesesan abiodun\source\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.exe
+C:\Users\adesesan abiodun\source\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.pdb
+C:\Users\adesesan abiodun\hotel management\repos\HotelManagement2\HotelManagement2\bin\Debug\HotelManagement2.exe.config
+C:\Users\adesesan abiodun\hotel management\repos\HotelManagement2\HotelManagement2\bin\Debug\HotelManagement2.exe
+C:\Users\adesesan abiodun\hotel management\repos\HotelManagement2\HotelManagement2\bin\Debug\HotelManagement2.pdb
+C:\Users\adesesan abiodun\hotel management\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.csproj.AssemblyReference.cache
+C:\Users\adesesan abiodun\hotel management\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.csproj.SuggestedBindingRedirects.cache
+C:\Users\adesesan abiodun\hotel management\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.Clientinfo.resources
+C:\Users\adesesan abiodun\hotel management\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.Form1.resources
+C:\Users\adesesan abiodun\hotel management\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.MainForm.resources
+C:\Users\adesesan abiodun\hotel management\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.Properties.Resources.resources
+C:\Users\adesesan abiodun\hotel management\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.ReservationInfo.resources
+C:\Users\adesesan abiodun\hotel management\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.Roominfo.resources
+C:\Users\adesesan abiodun\hotel management\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.Staffinfo.resources
+C:\Users\adesesan abiodun\hotel management\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.csproj.GenerateResource.cache
+C:\Users\adesesan abiodun\hotel management\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.csproj.CoreCompileInputs.cache
+C:\Users\adesesan abiodun\hotel management\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.exe
+C:\Users\adesesan abiodun\hotel management\repos\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.pdb
+D:\HotelManagement2\HotelManagement2\bin\Debug\HotelManagement2.exe.config
+D:\HotelManagement2\HotelManagement2\bin\Debug\HotelManagement2.exe
+D:\HotelManagement2\HotelManagement2\bin\Debug\HotelManagement2.pdb
+D:\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.csproj.AssemblyReference.cache
+D:\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.Clientinfo.resources
+D:\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.Form1.resources
+D:\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.MainForm.resources
+D:\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.Properties.Resources.resources
+D:\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.ReservationInfo.resources
+D:\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.Roominfo.resources
+D:\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.Staffinfo.resources
+D:\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.csproj.GenerateResource.cache
+D:\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.csproj.CoreCompileInputs.cache
+D:\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.exe
+D:\HotelManagement2\HotelManagement2\obj\Debug\HotelManagement2.pdb
